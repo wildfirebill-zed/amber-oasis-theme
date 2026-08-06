@@ -1,0 +1,8 @@
+id = "amber-oasis-theme"
+name = "Amber Oasis Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A amber oasis theme for Zed."
+repository = "https://github.com/example/amber-oasis-theme"
+themes = ["./themes/amber-oasis.json"]
